@@ -6,6 +6,13 @@ This project analyzes customer churn in a bank to identify customer segments and
 
 The project follows an end-to-end data analytics workflow, starting with data cleaning and exploratory data analysis in Python, followed by SQL-based analysis and an interactive Power BI dashboard.
 
+## Dashboard Preview
+
+![Bank Customer Churn Dashboard](images/dashboard.png)
+
+The interactive Power BI dashboard provides insights into customer churn,
+retention, geography, age groups, membership status, and product usage.
+
 ## Business Objectives
 
 - Calculate the overall customer churn and retention rates.
